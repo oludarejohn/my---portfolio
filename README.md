@@ -10,4 +10,4 @@ A clean, semantic HTML portfolio website built as part of the GoMyCode Web Devel
 - Smooth navigation
 
 ## Live Demo
-https://yourusername.github.io/john-west-portfolio/   (update after deployment)
+[https://github.com/oludarejohn/my---portfolio.git]
