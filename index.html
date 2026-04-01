@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John West | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+        section {
+            padding: 80px 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .about-text {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .project {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .project:hover {
+            transform: translateY(-10px);
+        }
+        .project img, .project video {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: white;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        th {
+            background-color: #667eea;
+            color: white;
+        }
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+        button:hover {
+            background: #5a6fd8;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        .video-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">John West</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home / Hero -->
+    <section id="home" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center; padding: 120px 2rem;">
+        <h1>Hello, I'm John West</h1>
+        <p style="font-size: 1.4rem; margin-top: 1rem;">Web Developer & Designer</p>
+        <p style="margin-top: 2rem;">Creating beautiful and functional digital experiences</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p class="about-text">
+            I'm a passionate web developer with experience in HTML, CSS, JavaScript, and modern frameworks. 
+            I love turning ideas into clean, responsive, and user-friendly websites. 
+            Currently based in Abeokuta, Ogun State, Nigeria.
+        </p>
+
+        <!-- Video -->
+        <div class="video-container">
+            <h3>My Introduction Video</h3>
+            <video controls width="100%" style="max-width: 700px; border-radius: 12px;">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p style="margin-top: 10px; font-size: 0.9rem;">(You can replace this video with your own by changing the src)</p>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" style="background-color: #f1f3f5;">
+        <h2>My Work</h2>
+        
+        <div class="work-grid">
+            <div class="project">
+                <img src="https://picsum.photos/id/1015/600/400" alt="Project 1">
+                <div style="padding: 1.5rem;">
+                    <h3>E-commerce Platform</h3>
+                    <p>Full-featured online store built with HTML, CSS & JavaScript.</p>
+                </div>
+            </div>
+            
+            <div class="project">
+                <img src="https://picsum.photos/id/237/600/400" alt="Project 2">
+                <div style="padding: 1.5rem;">
+                    <h3>Dashboard UI</h3>
+                    <p>Modern admin dashboard with data visualization.</p>
+                </div>
+            </div>
+            
+            <div class="project">
+                <video controls style="width: 100%; height: 200px; object-fit: cover;">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                </video>
+                <div style="padding: 1.5rem;">
+                    <h3>Video Portfolio Project</h3>
+                    <p>Interactive video showcase website.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+        <h2>Resume</h2>
+        
+        <h3 style="text-align: center; margin: 2rem 0;">Education & Experience</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Period</th>
+                    <th>Title</th>
+                    <th>Organization</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2024 - Present</td>
+                    <td>Web Development Student</td>
+                    <td>GoMyCode</td>
+                </tr>
+                <tr>
+                    <td>2023 - 2024</td>
+                    <td>Freelance Web Developer</td>
+                    <td>Self-employed</td>
+                </tr>
+                <tr>
+                    <td>2021 - 2023</td>
+                    <td>Bachelor in Computer Science</td>
+                    <td>University of Abomey-Calavi</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 style="text-align: center; margin: 3rem 0 1rem;">Skills</h3>
+        <ul style="max-width: 600px; margin: 0 auto; columns: 2; font-size: 1.1rem;">
+            <li>HTML5 & Semantic HTML</li>
+            <li>CSS3 & Responsive Design</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React Basics</li>
+            <li>Git & GitHub</li>
+            <li>UI/UX Principles</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section with HTML Form -->
+    <section id="contact" style="background-color: #f1f3f5;">
+        <h2>Contact Me</h2>
+        
+        <form action="#" method="POST" onsubmit="alert('Thank you! Your message has been sent. (This is a demo)'); return false;">
+            <input type="text" name="name" placeholder="Your Full Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="subject" placeholder="Subject">
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            <div style="text-align: center; margin-top: 1rem;">
+                <button type="submit">Send Message</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>@copy; 2026 John West. All Rights Reserved.</p>
+        <p style="margin-top: 0.5rem;">
+            <a href="#home" style="color: #aaa; text-decoration: none; margin: 0 10px;">Home</a> |
+            <a href="#about" style="color: #aaa; text-decoration: none; margin: 0 10px;">About</a> |
+            <a href="#work" style="color: #aaa; text-decoration: none; margin: 0 10px;">Work</a> |
+            <a href="#resume" style="color: #aaa; text-decoration: none; margin: 0 10px;">Resume</a> |
+            <a href="#contact" style="color: #aaa; text-decoration: none; margin: 0 10px;">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>
